@@ -1,8 +1,20 @@
+<p align="left">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=engin-nvr&color=green&style=for-the-badge"/>
+  <a href="https://github.com/engin-nvr?tab=repositories&sort=stargazers"><img alt="Total stars" src="https://custom-icon-badges.demolab.com/github/stars/engin-nvr?color=55960c&style=for-the-badge&labelColor=488207&logo=star"/></a>
+  <a href="https://github.com/engin-nvr?tab=followers"><img alt="Followers" src="https://custom-icon-badges.demolab.com/github/followers/engin-nvr?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=person-add&label=Follow&logoColor=white"/></a>
+</p>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=35&duration=3500&pause=300&color=%2300FF00&center=true&vCenter=true&width=500&lines=Hi+I'm+Engin;Welcome+to+my+profile!;I'm+a+DevOps+Engineer;and+AWS+Solutions+Architect;CKA+%7C+AWS+SAA+%7C+AWS+CCP" alt="Hi, I'm Engin, a DevOps Engineer and AWS Solutions Architect"/>
+</div>
+
 # Hi, I'm Engin 👋
 
 **DevOps Engineer · AWS Solutions Architect**
 
 I build and run cloud infrastructure on GCP and AWS with Kubernetes, Terraform and Argo CD. 3+ years of making deliveries repeatable, systems observable and changes easy to roll back.
+
+**Connect with me** <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/engin-unver/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/engin_nvr)
@@ -29,7 +41,17 @@ I build and run cloud infrastructure on GCP and AWS with Kubernetes, Terraform a
 
 ## Projects
 
-- [**petclinic-microservices-with-db**](https://github.com/engin-nvr/petclinic-microservices-with-db): CI/CD for Spring Boot microservices with Jenkins, Kubernetes, Helm and AWS
-- [**my-phonebook-with-kubernetes**](https://github.com/engin-nvr/my-phonebook-with-kubernetes): a containerized app on Kubernetes with Terraform and MySQL
+<p align="left">
+<a href="https://github.com/engin-nvr/petclinic-microservices-with-db"><img width="400" alt="petclinic-microservices-with-db" src="https://github-readme-stats.vercel.app/api/pin/?username=engin-nvr&repo=petclinic-microservices-with-db&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866"/></a>
+<a href="https://github.com/engin-nvr/my-phonebook-with-kubernetes"><img width="400" alt="my-phonebook-with-kubernetes" src="https://github-readme-stats.vercel.app/api/pin/?username=engin-nvr&repo=my-phonebook-with-kubernetes&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866"/></a>
+<a href="https://github.com/engin-nvr/my-jenkins-pipeline"><img width="400" alt="my-jenkins-pipeline" src="https://github-readme-stats.vercel.app/api/pin/?username=engin-nvr&repo=my-jenkins-pipeline&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866"/></a>
+<a href="https://github.com/engin-nvr/my-blog-page-application-in-AWS-architecture"><img width="400" alt="my-blog-page-application-in-AWS-architecture" src="https://github-readme-stats.vercel.app/api/pin/?username=engin-nvr&repo=my-blog-page-application-in-AWS-architecture&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866"/></a>
+</p>
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=engin-nvr&show_icons=true&theme=transparent&hide_border=true)
+## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="25" alt=""> GitHub stats
+
+<div align="center">
+<img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=engin-nvr&theme=moltack&show_icons=true"/>
+<img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=engin-nvr&theme=moltack"/>
+<img alt="Profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=engin-nvr&theme=dark"/>
+</div>
