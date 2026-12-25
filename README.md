@@ -5,14 +5,16 @@
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=35&duration=3500&pause=300&color=%2300FF00&center=true&vCenter=true&width=500&lines=Hi+I'm+Engin;Welcome+to+my+profile!;I'm+a+DevOps+Engineer;and+AWS+Solutions+Architect;CKA+%7C+AWS+SAA+%7C+AWS+CCP" alt="Hi, I'm Engin, a DevOps Engineer and AWS Solutions Architect"/>
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=35&duration=3500&pause=300&color=%2300FF00&center=true&vCenter=true&width=500&lines=DevOps+%26+Platform+Engineer;Kubernetes+%7C+Terraform+%7C+Argo+CD;GitOps+on+GCP+and+AWS;AI+agents+and+local+models;Learning+security+hands-on;Building+Raven+OS" alt="DevOps and Platform Engineer: Kubernetes, Terraform, Argo CD, GitOps on GCP and AWS, AI agents, security, Raven OS"/>
 </div>
 
 # Hi, I'm Engin 👋
 
-**DevOps Engineer · AWS Solutions Architect**
+**DevOps & Platform Engineer · AWS Solutions Architect**
 
-I build and run cloud infrastructure on GCP and AWS with Kubernetes, Terraform and Argo CD. 3+ years of making deliveries repeatable, systems observable and changes easy to roll back.
+I build and run cloud platforms on GCP and AWS with Kubernetes, Terraform and Argo CD. In 3+ years I have learned to value three things: deliveries that repeat, systems you can see into, and changes that are easy to roll back.
+
+These days I also explore how AI agents can take over routine operations work, and I learn security by practicing it in my home lab.
 
 **Connect with me** <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="">
 
@@ -26,6 +28,7 @@ I build and run cloud infrastructure on GCP and AWS with Kubernetes, Terraform a
 
 - **GitOps and observability** on Kubernetes
 - **AI-assisted operations** with coding agents and small local models
+- **Security**, learning by doing: image scanning, secrets management and small home labs
 - **Raven OS**, my side project: a browser desktop in JavaScript and Rust/WASM, with a real terminal in a rootless container and a notes search that can answer with a local model. Not public yet.
 
 ## Toolbox
