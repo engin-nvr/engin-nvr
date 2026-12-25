@@ -52,7 +52,6 @@ I build and run cloud infrastructure on GCP and AWS with Kubernetes, Terraform a
 ## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="25" alt=""> GitHub stats
 
 <div align="center">
-<img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=engin-nvr&theme=moltack&show_icons=true"/>
 <img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=engin-nvr&theme=moltack"/>
 <img alt="Profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=engin-nvr&theme=dark"/>
 </div>
