@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="my-phonebook-with-kubernetes: Containerized phonebook app with Kubernetes, Docker, Terraform, MySQL and Bash scripting.">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="my-phonebook-with-kubernetes: Phonebook app on Kubernetes with a Helm chart, Docker, MySQL and Python.">
 <rect width="400" height="140" rx="5" fill="#1F222E"/>
 <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
 <text x="25" y="36" font-size="18" font-weight="600" fill="#F85D7F">my-phonebook-with-kubernetes</text>
-<text x="25" y="66" font-size="13" fill="#fff">Containerized phonebook app with Kubernetes,</text>
-<text x="25" y="84" font-size="13" fill="#fff">Docker, Terraform, MySQL and Bash scripting.</text>
+<text x="25" y="66" font-size="13" fill="#fff">Phonebook app on Kubernetes with a Helm</text>
+<text x="25" y="84" font-size="13" fill="#fff">chart, Docker, MySQL and Python.</text>
 <circle cx="31" cy="115" r="6" fill="#3572A5"/>
 <text x="44" y="119" font-size="12" fill="#fff">Python</text>
 </g>
