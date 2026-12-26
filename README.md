@@ -46,6 +46,7 @@ These days I also explore how AI agents can take over routine operations work, a
 ## Projects
 
 <p align="left">
+<a href="https://github.com/engin-nvr/ai-lock"><img width="400" alt="ai-lock" src="https://github-readme-stats.vercel.app/api/pin/?username=engin-nvr&repo=ai-lock&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866"/></a>
 <a href="https://github.com/engin-nvr/petclinic-microservices-with-db"><img width="400" alt="petclinic-microservices-with-db" src="https://github-readme-stats.vercel.app/api/pin/?username=engin-nvr&repo=petclinic-microservices-with-db&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866"/></a>
 <a href="https://github.com/engin-nvr/my-phonebook-with-kubernetes"><img width="400" alt="my-phonebook-with-kubernetes" src="https://github-readme-stats.vercel.app/api/pin/?username=engin-nvr&repo=my-phonebook-with-kubernetes&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866"/></a>
 <a href="https://github.com/engin-nvr/my-jenkins-pipeline"><img width="400" alt="my-jenkins-pipeline" src="https://github-readme-stats.vercel.app/api/pin/?username=engin-nvr&repo=my-jenkins-pipeline&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866"/></a>
