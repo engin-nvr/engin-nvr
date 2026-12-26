@@ -10,25 +10,23 @@
 
 # Hi, I'm Engin 👋
 
-**DevOps & Platform Engineer · AWS Solutions Architect**
+**DevOps & Platform Engineer · AWS Certified Solutions Architect – Associate**
 
-I build and run cloud platforms on GCP and AWS with Kubernetes, Terraform and Argo CD. In 3+ years I have learned to value three things: deliveries that repeat, systems you can see into, and changes that are easy to roll back.
+I build and run cloud platforms on GCP and AWS with Kubernetes, Terraform and Argo CD. In 3 years I have learned to value three things: deliveries that repeat, systems you can see into, and changes that are easy to roll back.
 
-These days I also explore how AI agents can take over routine operations work, and I learn security by practicing it in my home lab.
+I like automating manual, error-prone work so it runs the same way every time, and I am moving toward DevSecOps and platform security.
 
 **Connect with me** <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25" alt="">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/engin-unver/)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/engin_nvr)
-![CKA](https://img.shields.io/badge/CKA-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![AWS SAA](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square)
-![AWS CCP](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=flat-square)
 
 ## Now
 
 - **GitOps and observability** on Kubernetes
-- **AI-assisted operations** with coding agents and small local models
-- **Security**, learning by doing: image scanning, secrets management and small home labs
+- **AI-assisted operations**: agents that read failed CI builds, cluster events and log errors, then point to the likely root cause
+- **Security**: cluster hardening, secrets with Vault, SSO with Keycloak and vulnerability triage
 - **Raven OS**, my side project: a browser desktop in JavaScript and Rust/WASM, with a real terminal in a rootless container and a notes search that can answer with a local model. Not public yet.
 
 ## Toolbox
@@ -36,7 +34,7 @@ These days I also explore how AI agents can take over routine operations work, a
 | | |
 | --- | --- |
 | **Cloud** | ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
-| **Platform** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) |
+| **Platform** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Rancher](https://img.shields.io/badge/Rancher-0075A8?style=flat-square&logo=rancher&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white) |
 | **IaC and delivery** | ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-126ED3?style=flat-square&logo=sonarqubeserver&logoColor=white) |
 | **Observability** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Elastic](https://img.shields.io/badge/Elastic-005571?style=flat-square&logo=elasticstack&logoColor=white) |
 | **Security** | ![Vault](https://img.shields.io/badge/Vault-333333?style=flat-square&logo=vault&logoColor=white) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white) ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white) ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white) |
