@@ -27,6 +27,7 @@ I like automating manual, error-prone work so it runs the same way every time, a
 - **GitOps and observability** on Kubernetes
 - **AI-assisted operations**: agents that read failed CI builds, cluster events and log errors, then point to the likely root cause
 - **Security**: cluster hardening, secrets with Vault, SSO with Keycloak and vulnerability triage
+- **GitOps platform demo**: a small platform that runs on a laptop with kind, Argo CD, Prometheus and Grafana, built with one command. I will share it publicly later.
 - **Raven OS**, my side project: a browser desktop in JavaScript and Rust/WASM, with a real terminal in a rootless container and a notes search that can answer with a local model. Not public yet.
 
 ## Toolbox
