@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="140" viewBox="0 0 400 140" role="img" aria-label="my-jenkins-pipeline: CI/CD pipeline using Jenkins, Ansible, Docker, Terraform, EC2, PostgreSQL, ECR and React.">
+<rect width="400" height="140" rx="5" fill="#1F222E"/>
+<g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
+<text x="25" y="36" font-size="18" font-weight="600" fill="#F85D7F">my-jenkins-pipeline</text>
+<text x="25" y="66" font-size="13" fill="#fff">CI/CD pipeline using Jenkins, Ansible, Docker,</text>
+<text x="25" y="84" font-size="13" fill="#fff">Terraform, EC2, PostgreSQL, ECR and React.</text>
+<circle cx="31" cy="115" r="6" fill="#f1e05a"/>
+<text x="44" y="119" font-size="12" fill="#fff">JavaScript</text>
+</g>
+</svg>
